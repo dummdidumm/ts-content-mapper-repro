@@ -1,0 +1,15 @@
+{
+  "name": "widgets",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./Widget": {
+      "types": "./dist/Widget.d.foo.ts",
+      "default": "./dist/Widget.foo"
+    }
+  }
+}

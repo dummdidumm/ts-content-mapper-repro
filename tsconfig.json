@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "skipLibCheck": false,
+    "types": []
+  },
+  "include": ["src/**/*"],
+  "contentMappers": [{ "package": "foo-mapper", "include": ["src/**/*"] }]
+}

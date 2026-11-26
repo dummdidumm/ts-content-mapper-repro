@@ -1,0 +1,11 @@
+{
+  "name": "lib-repro-typescript-only",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tsc": "tsc --noEmit --runExternalCode"
+  },
+  "devDependencies": {
+    "typescript": "7.1.0-dev.20261125.1"
+  }
+}
